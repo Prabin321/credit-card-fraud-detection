@@ -1,0 +1,25 @@
+# Local Python environment
+.venv/
+
+# Downloaded datasets (Kaggle terms: do not redistribute). Keep the instructions file.
+data/*
+!data/README.md
+
+# Temporary Python and notebook files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# CatBoost training logs (regenerated on every run)
+catboost_info/
+
+# OS / download metadata
+.DS_Store
+*:Zone.Identifier
+
+# Local credentials (e.g. Kaggle API token)
+.env
+kaggle.json
+
+# Kaggle submission output (regenerate with submission.ipynb)
+submission.csv

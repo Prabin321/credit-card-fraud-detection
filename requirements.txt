@@ -1,0 +1,12 @@
+# Versions marked == are the ones recorded in the notebook's own output (Python 3.13.18 environment;
+# see the `%pip install catboost` cell in credit_fraud_detection.ipynb).
+# scikit-learn / seaborn / Jupyter versions were not recorded, so lower bounds are given.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn>=0.13
+scikit-learn>=1.9
+catboost==1.2.10
+jupyterlab>=4
+ipykernel>=6
